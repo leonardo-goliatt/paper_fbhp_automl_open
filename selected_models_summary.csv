@@ -1,0 +1,26 @@
+Framework,Selected model or configuration,Frequency,Denominator,Percentage
+AutoGluon,WeightedEnsemble_L2 (level-2 weighted ensemble),30,30,100.0
+Auto-Sklearn,Gaussian process regressor (ensemble member),50,50,100.0
+Auto-Sklearn,Single-model ensemble,14,30,46.7
+Auto-Sklearn,Two-model ensemble,12,30,40.0
+Auto-Sklearn,Three-model ensemble,4,30,13.3
+FLAML,XGBoost (xgboost),12,30,40.0
+FLAML,XGBoost depth-limited (xgb_limitdepth),11,30,36.7
+FLAML,Histogram gradient boosting (histgb),4,30,13.3
+FLAML,LightGBM (lgbm),3,30,10.0
+TPOT,Terminal estimator XGBoost regressor,15,30,50.0
+TPOT,Terminal estimator ExtraTrees regressor,6,30,20.0
+TPOT,Terminal estimator LassoLarsCV,3,30,10.0
+TPOT,Terminal estimator GradientBoosting regressor,3,30,10.0
+TPOT,Terminal estimator RidgeCV,2,30,6.7
+TPOT,Terminal estimator RandomForest regressor,1,30,3.3
+TPOT,Pipeline with at least one stacking estimator,28,30,93.3
+H2O,StackedEnsemble AllModels,15,30,50.0
+H2O,StackedEnsemble BestOfFamily,15,30,50.0
+Fedot,Terminal operation CatBoost regressor,15,30,50.0
+Fedot,Terminal operation RandomForest regressor,6,30,20.0
+Fedot,Terminal operation Ridge,5,30,16.7
+Fedot,Terminal operation Linear,2,30,6.7
+Fedot,Terminal operation AdaBoost regressor,1,30,3.3
+Fedot,Terminal operation Lasso,1,30,3.3
+Fedot,Pipeline containing a scaling node,21,30,70.0

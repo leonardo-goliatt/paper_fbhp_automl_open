@@ -1,0 +1,181 @@
+framework,run,selected_model,model_kind,detail
+AutoGluon,0,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,1,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,2,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,3,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,4,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,5,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,6,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,7,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,8,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,9,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,10,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,11,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,12,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,13,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,14,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,15,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,16,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,17,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,18,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,19,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,20,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,21,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,22,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,23,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,24,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,25,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,26,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,27,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,28,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoGluon,29,WeightedEnsemble_L2,weighted ensemble (level 2),12 base models trained; version 0.7.0
+AutoSklearn,0,GaussianProcessRegressor + GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 3 regressor(s),"weights 0.333, 0.333, 0.333"
+AutoSklearn,1,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.333, 0.667"
+AutoSklearn,2,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.667, 0.333"
+AutoSklearn,3,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.333, 0.667"
+AutoSklearn,4,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.333, 0.667"
+AutoSklearn,5,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.667, 0.333"
+AutoSklearn,6,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,7,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,8,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.333, 0.667"
+AutoSklearn,9,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,10,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,11,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,12,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,13,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,14,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,15,GaussianProcessRegressor + GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 3 regressor(s),"weights 0.333, 0.333, 0.333"
+AutoSklearn,16,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,17,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,18,GaussianProcessRegressor + GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 3 regressor(s),"weights 0.333, 0.333, 0.333"
+AutoSklearn,19,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.333, 0.667"
+AutoSklearn,20,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,21,GaussianProcessRegressor + GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 3 regressor(s),"weights 0.333, 0.333, 0.333"
+AutoSklearn,22,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,23,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.667, 0.333"
+AutoSklearn,24,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,25,GaussianProcessRegressor,ensemble of 1 regressor(s),weights 1.0
+AutoSklearn,26,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.333, 0.667"
+AutoSklearn,27,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.333, 0.667"
+AutoSklearn,28,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.333, 0.667"
+AutoSklearn,29,GaussianProcessRegressor + GaussianProcessRegressor,ensemble of 2 regressor(s),"weights 0.333, 0.667"
+FLAML,0,xgboost,single estimator,best_config in source file
+FLAML,1,xgb_limitdepth,single estimator,best_config in source file
+FLAML,2,xgboost,single estimator,best_config in source file
+FLAML,3,histgb,single estimator,best_config in source file
+FLAML,4,xgboost,single estimator,best_config in source file
+FLAML,5,xgb_limitdepth,single estimator,best_config in source file
+FLAML,6,xgb_limitdepth,single estimator,best_config in source file
+FLAML,7,xgboost,single estimator,best_config in source file
+FLAML,8,xgboost,single estimator,best_config in source file
+FLAML,9,xgb_limitdepth,single estimator,best_config in source file
+FLAML,10,xgboost,single estimator,best_config in source file
+FLAML,11,histgb,single estimator,best_config in source file
+FLAML,12,xgb_limitdepth,single estimator,best_config in source file
+FLAML,13,xgb_limitdepth,single estimator,best_config in source file
+FLAML,14,histgb,single estimator,best_config in source file
+FLAML,15,xgb_limitdepth,single estimator,best_config in source file
+FLAML,16,xgb_limitdepth,single estimator,best_config in source file
+FLAML,17,xgb_limitdepth,single estimator,best_config in source file
+FLAML,18,xgboost,single estimator,best_config in source file
+FLAML,19,xgboost,single estimator,best_config in source file
+FLAML,20,xgb_limitdepth,single estimator,best_config in source file
+FLAML,21,xgb_limitdepth,single estimator,best_config in source file
+FLAML,22,histgb,single estimator,best_config in source file
+FLAML,23,xgboost,single estimator,best_config in source file
+FLAML,24,lgbm,single estimator,best_config in source file
+FLAML,25,xgboost,single estimator,best_config in source file
+FLAML,26,lgbm,single estimator,best_config in source file
+FLAML,27,xgboost,single estimator,best_config in source file
+FLAML,28,xgboost,single estimator,best_config in source file
+FLAML,29,lgbm,single estimator,best_config in source file
+Fedot,0,scaling -> catboostreg,evolved pipeline,terminal operation catboostreg; 2 nodes
+Fedot,1,scaling -> catboostreg,evolved pipeline,terminal operation catboostreg; 2 nodes
+Fedot,2,scaling -> catboostreg,evolved pipeline,terminal operation catboostreg; 2 nodes
+Fedot,3,ransac_non_lin_reg -> catboostreg -> ridge,evolved pipeline,terminal operation ridge; 3 nodes
+Fedot,4,catboostreg,evolved pipeline,terminal operation catboostreg; 1 nodes
+Fedot,5,scaling -> catboostreg -> scaling -> ridge,evolved pipeline,terminal operation ridge; 4 nodes
+Fedot,6,scaling -> sgdr -> ransac_non_lin_reg -> rfr,evolved pipeline,terminal operation rfr; 4 nodes
+Fedot,7,normalization -> scaling -> catboostreg,evolved pipeline,terminal operation catboostreg; 3 nodes
+Fedot,8,scaling -> normalization -> ridge -> rfr,evolved pipeline,terminal operation rfr; 4 nodes
+Fedot,9,scaling -> catboostreg -> ridge -> ridge,evolved pipeline,terminal operation ridge; 4 nodes
+Fedot,10,scaling -> catboostreg,evolved pipeline,terminal operation catboostreg; 2 nodes
+Fedot,11,scaling -> rfr,evolved pipeline,terminal operation rfr; 2 nodes
+Fedot,12,scaling -> ridge -> fast_ica -> adareg,evolved pipeline,terminal operation adareg; 4 nodes
+Fedot,13,scaling -> catboostreg,evolved pipeline,terminal operation catboostreg; 2 nodes
+Fedot,14,scaling -> catboostreg,evolved pipeline,terminal operation catboostreg; 2 nodes
+Fedot,15,catboostreg,evolved pipeline,terminal operation catboostreg; 1 nodes
+Fedot,16,catboostreg -> lasso,evolved pipeline,terminal operation lasso; 2 nodes
+Fedot,17,catboostreg,evolved pipeline,terminal operation catboostreg; 1 nodes
+Fedot,18,resample -> scaling -> poly_features -> ridge,evolved pipeline,terminal operation ridge; 4 nodes
+Fedot,19,catboostreg,evolved pipeline,terminal operation catboostreg; 1 nodes
+Fedot,20,linear -> resample -> scaling -> rfr,evolved pipeline,terminal operation linear; 4 nodes
+Fedot,21,catboostreg,evolved pipeline,terminal operation catboostreg; 1 nodes
+Fedot,22,resample -> catboostreg -> scaling -> ridge,evolved pipeline,terminal operation ridge; 4 nodes
+Fedot,23,catboostreg,evolved pipeline,terminal operation catboostreg; 1 nodes
+Fedot,24,scaling -> catboostreg -> scaling -> linear,evolved pipeline,terminal operation linear; 4 nodes
+Fedot,25,scaling -> rfr,evolved pipeline,terminal operation rfr; 2 nodes
+Fedot,26,scaling -> catboostreg,evolved pipeline,terminal operation catboostreg; 2 nodes
+Fedot,27,scaling -> ridge -> rfr,evolved pipeline,terminal operation rfr; 3 nodes
+Fedot,28,catboostreg,evolved pipeline,terminal operation catboostreg; 1 nodes
+Fedot,29,pca -> scaling -> rfr,evolved pipeline,terminal operation rfr; 3 nodes
+H2O,0,StackedEnsemble_AllModels,stacked ensemble,125 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261223_210158
+H2O,1,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261223_212249
+H2O,2,StackedEnsemble_AllModels,stacked ensemble,93 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261223_214438
+H2O,3,StackedEnsemble_AllModels,stacked ensemble,110 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261223_220445
+H2O,4,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_4_AutoML_1_20261223_222638
+H2O,5,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261223_224610
+H2O,6,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261223_230758
+H2O,7,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261223_232844
+H2O,8,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261223_235056
+H2O,9,StackedEnsemble_AllModels,stacked ensemble,144 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_01047
+H2O,10,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261224_03056
+H2O,11,StackedEnsemble_AllModels,stacked ensemble,85 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_05304
+H2O,12,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261224_11500
+H2O,13,StackedEnsemble_AllModels,stacked ensemble,132 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_13620
+H2O,14,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261224_15915
+H2O,15,StackedEnsemble_AllModels,stacked ensemble,71 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_32357
+H2O,16,StackedEnsemble_AllModels,stacked ensemble,143 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_40746
+H2O,17,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261224_43128
+H2O,18,StackedEnsemble_AllModels,stacked ensemble,110 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_53018
+H2O,19,StackedEnsemble_AllModels,stacked ensemble,163 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_60037
+H2O,20,StackedEnsemble_AllModels,stacked ensemble,85 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_70056
+H2O,21,StackedEnsemble_AllModels,stacked ensemble,86 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_72225
+H2O,22,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_4_AutoML_1_20261224_74218
+H2O,23,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261224_81138
+H2O,24,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261224_84801
+H2O,25,StackedEnsemble_AllModels,stacked ensemble,116 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_91048
+H2O,26,StackedEnsemble_AllModels,stacked ensemble,117 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_93202
+H2O,27,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_6_AutoML_1_20261224_100050
+H2O,28,StackedEnsemble_AllModels,stacked ensemble,157 base models; leader StackedEnsemble_AllModels_6_AutoML_1_20261224_102306
+H2O,29,StackedEnsemble_BestOfFamily,stacked ensemble,6 base models; leader StackedEnsemble_BestOfFamily_4_AutoML_1_20261224_104607
+TPOT,0,minmaxscaler -> stackingestimator -> randomforestregressor,evolved pipeline,terminal estimator randomforestregressor; 3 steps
+TPOT,1,stackingestimator -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 2 steps
+TPOT,2,stackingestimator -> extratreesregressor,evolved pipeline,terminal estimator extratreesregressor; 2 steps
+TPOT,3,minmaxscaler -> maxabsscaler -> stackingestimator -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 4 steps
+TPOT,4,stackingestimator-1 -> standardscaler -> stackingestimator-2 -> lassolarscv,evolved pipeline,terminal estimator lassolarscv; 4 steps
+TPOT,5,standardscaler -> stackingestimator -> robustscaler -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 4 steps
+TPOT,6,featureunion -> extratreesregressor,evolved pipeline,terminal estimator extratreesregressor; 2 steps
+TPOT,7,standardscaler -> stackingestimator -> extratreesregressor,evolved pipeline,terminal estimator extratreesregressor; 3 steps
+TPOT,8,stackingestimator -> maxabsscaler -> gradientboostingregressor,evolved pipeline,terminal estimator gradientboostingregressor; 3 steps
+TPOT,9,standardscaler -> stackingestimator -> robustscaler -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 4 steps
+TPOT,10,stackingestimator -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 2 steps
+TPOT,11,stackingestimator -> gradientboostingregressor,evolved pipeline,terminal estimator gradientboostingregressor; 2 steps
+TPOT,12,stackingestimator-1 -> stackingestimator-2 -> selectpercentile -> ridgecv,evolved pipeline,terminal estimator ridgecv; 4 steps
+TPOT,13,zerocount -> minmaxscaler -> polynomialfeatures -> stackingestimator -> extratreesregressor,evolved pipeline,terminal estimator extratreesregressor; 5 steps
+TPOT,14,standardscaler -> stackingestimator -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 3 steps
+TPOT,15,stackingestimator -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 2 steps
+TPOT,16,robustscaler -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 2 steps
+TPOT,17,stackingestimator -> minmaxscaler -> polynomialfeatures -> ridgecv,evolved pipeline,terminal estimator ridgecv; 4 steps
+TPOT,18,stackingestimator -> standardscaler -> polynomialfeatures -> gradientboostingregressor,evolved pipeline,terminal estimator gradientboostingregressor; 4 steps
+TPOT,19,stackingestimator -> polynomialfeatures -> maxabsscaler -> lassolarscv,evolved pipeline,terminal estimator lassolarscv; 4 steps
+TPOT,20,stackingestimator -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 2 steps
+TPOT,21,stackingestimator-1 -> stackingestimator-2 -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 3 steps
+TPOT,22,stackingestimator-1 -> stackingestimator-2 -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 3 steps
+TPOT,23,stackingestimator -> polynomialfeatures -> lassolarscv,evolved pipeline,terminal estimator lassolarscv; 3 steps
+TPOT,24,stackingestimator -> extratreesregressor,evolved pipeline,terminal estimator extratreesregressor; 2 steps
+TPOT,25,maxabsscaler -> stackingestimator -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 3 steps
+TPOT,26,stackingestimator -> minmaxscaler -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 3 steps
+TPOT,27,minmaxscaler -> stackingestimator -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 3 steps
+TPOT,28,stackingestimator -> maxabsscaler -> polynomialfeatures -> extratreesregressor,evolved pipeline,terminal estimator extratreesregressor; 4 steps
+TPOT,29,stackingestimator -> xgbregressor,evolved pipeline,terminal estimator xgbregressor; 2 steps
