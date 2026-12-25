@@ -1,0 +1,2267 @@
+[
+  {
+    "run": 20,
+    "seed": 1741,
+    "estimator": "H2O",
+    "dataset": "F1-FBHP",
+    "target": "FBHP",
+    "feature_names": [
+      "WHP",
+      "WFR",
+      "OFR",
+      "GFR",
+      "WPD",
+      "API",
+      "ID",
+      "WBHT"
+    ],
+    "time_budget": 240,
+    "memory_limit_autosklearn_mb": 4096,
+    "status": "complete",
+    "framework_version": "3.46.0.6",
+    "memory_total_gb": 31.278865814208984,
+    "memory_available_gb": 13.265937805175781,
+    "swap_used_gb": 0.7946968078613281,
+    "training_time": 238.22627925599227,
+    "inference_time": 0.25512266499572434,
+    "elapsed_time": 238.481401920988,
+    "budget_overrun": 0,
+    "budget_utilization": 99.26094968999678,
+    "y_pred": [
+      2196.4753219074582,
+      2121.198426029128,
+      3006.533260050672,
+      2545.174864658936,
+      2046.8789500972396,
+      2912.883416322553,
+      2666.827591664764,
+      2309.72278983898,
+      2230.313347570819,
+      2887.794389025048,
+      2296.24857588943,
+      2616.64592431551,
+      2856.188841163086,
+      2581.922518929124,
+      2628.8959220678635,
+      2066.4134502822653,
+      2302.331189860576,
+      2908.647044645362,
+      2277.0445879538734,
+      2490.428964295381,
+      2082.7753354622137,
+      2717.8183969248776,
+      2200.7151869481545,
+      2794.119309801501,
+      2922.313074280348,
+      2936.678101861356,
+      2151.3628746353825,
+      2507.9863886658845,
+      2889.8377545034937,
+      2241.2890328281665,
+      2714.6188187051607,
+      3013.9383016337333,
+      2231.3552775966223,
+      2331.030077467568,
+      2723.5609855418475,
+      2165.374949661465,
+      2301.743421617749,
+      3040.654342456311,
+      2320.2112101431794,
+      2752.7089413556573,
+      2875.951030077774,
+      2892.090307658408,
+      2858.4961044078186,
+      2946.711625855724,
+      2919.3067119502257,
+      2647.439801979488,
+      2101.910714202756,
+      2699.15064106558,
+      2230.6225590862814,
+      2081.441996397311,
+      2676.18603023487,
+      2600.973766080674,
+      2542.901300737393,
+      2406.082890360404,
+      3595.5870840732387,
+      1949.2357988391943,
+      2185.903736195224,
+      2236.0452339729954,
+      2118.279968455045,
+      2991.8120377399123,
+      2184.1419318122284,
+      2428.5681201859707,
+      2088.2299150037634,
+      2601.2952966718512,
+      2271.1032185882777,
+      2441.356989109904,
+      2358.076068310565,
+      2173.4307041648794,
+      2289.11044277598,
+      2846.727791192156,
+      2536.268490320862,
+      2600.580532163144,
+      2993.1905673524866,
+      2100.9945239843973,
+      2503.961429882981,
+      3030.8986154286945,
+      2784.7513641892824,
+      2152.4287028049275,
+      2545.8661335353395,
+      2354.859075577042,
+      2350.367953166659,
+      2185.6310913051702,
+      2091.169359109735,
+      3521.424483231444,
+      2959.237024378412,
+      2403.6977605589955,
+      3314.281811613748,
+      2330.2040499872305,
+      2184.521853997502,
+      2889.9272160182663,
+      2440.963081690168,
+      2301.7840541272235,
+      2735.1564423286377,
+      2820.1944854191547,
+      2578.2235484401085,
+      2409.303820323492,
+      2078.618796033631,
+      3043.8037692032785,
+      2547.588246361824,
+      2188.634603638139,
+      2153.953987329551,
+      3060.983827891083,
+      2521.5121748920915,
+      2203.082767437252,
+      2413.9840258008417,
+      2368.2399657194283,
+      2485.2191454962067,
+      3025.254299752708,
+      2507.3747445931544,
+      2141.361252372821,
+      2184.3421549854675,
+      3096.603583987046,
+      2241.462111929463,
+      2000.1269697612663,
+      2230.4285171673705,
+      2691.0118423029826,
+      2093.8378751036507,
+      2080.40357382603,
+      2120.771446657614,
+      2259.1865526712263,
+      1976.5410288866517,
+      2225.0308675097635,
+      2115.9463786793376,
+      2169.0243452348245,
+      2413.487259631364,
+      2741.6113307599594,
+      2085.6933717988827,
+      2304.407175065594,
+      2112.489140675051,
+      2503.113624144233,
+      3065.720363910645,
+      2357.399817716508,
+      2042.4086469580247,
+      2476.8229760985564,
+      2817.0315335387413,
+      2176.429949005073,
+      2578.8855800030424,
+      3015.386093112193,
+      2580.560560172345,
+      2685.01668684618,
+      2915.355250814917,
+      2773.738894478304,
+      2784.337827600815,
+      2634.044764853961,
+      2424.596231662434,
+      2688.11594834306,
+      2390.923385679996,
+      3474.446051655811,
+      2778.0208896295226,
+      2208.0590419220466,
+      3062.027538216897,
+      2255.388143472508,
+      2280.7979277645118,
+      2626.859613764187,
+      2316.1690207287043,
+      2335.1034605144387,
+      3203.1237890323027,
+      1967.799927602072,
+      2965.8796311918786,
+      2034.2417647126117,
+      2340.981894384546,
+      2186.967124127121,
+      2890.904884989096,
+      2347.6305066567443,
+      2325.427762447462,
+      2333.516433178874,
+      3132.189119577001,
+      2027.6700974296675,
+      2947.8098622427638,
+      2019.81048039475,
+      2500.471691136427,
+      2261.9432932258774,
+      2272.0506045944385,
+      2379.6626150994143,
+      2341.2749698416465,
+      2636.2535918173835,
+      2627.0160114862,
+      2861.779131243106,
+      2952.2369539170727,
+      2245.0378981980466,
+      2002.3342199596127,
+      2055.8248446025736,
+      2132.939311323977,
+      2063.0335307781893,
+      2281.0763110424027,
+      2044.0353634068683,
+      2675.5933455697195,
+      3161.36581169602,
+      2495.5184466238,
+      2088.183989495527,
+      2415.3377733939114,
+      2105.489112861794,
+      2244.965708054413,
+      2284.9076528198702,
+      2783.038640148179,
+      3137.259435630965,
+      2168.111305479626,
+      2291.5035182916176,
+      2451.9112336494154
+    ],
+    "y_test": [
+      2300,
+      2230,
+      3052,
+      2629,
+      2049,
+      2810,
+      2679,
+      2306,
+      2301,
+      2950,
+      2460,
+      2566,
+      2965,
+      2728,
+      2621,
+      2174,
+      2240,
+      2731,
+      2726,
+      2690,
+      2040,
+      2484,
+      2268,
+      2838,
+      2846,
+      3149,
+      2094,
+      2588,
+      3146,
+      2345,
+      2584,
+      3196,
+      2312,
+      2244,
+      2997,
+      2212,
+      2384,
+      3125,
+      2408,
+      2953,
+      2995,
+      3152,
+      2784,
+      2965,
+      2984,
+      2510,
+      2104,
+      2609,
+      2430,
+      2114,
+      2884,
+      2730,
+      2783,
+      2480,
+      3698,
+      1818,
+      2224,
+      2414,
+      2349,
+      2967,
+      2316,
+      2511,
+      2138,
+      2571,
+      2289,
+      2289,
+      2341,
+      2424,
+      2293,
+      2635,
+      2452,
+      2789,
+      3103,
+      2310,
+      2652,
+      2922,
+      3076,
+      2129,
+      2380,
+      2342,
+      2366,
+      2169,
+      2019,
+      3589,
+      2729,
+      2263,
+      3140,
+      2210,
+      2107,
+      2836,
+      2282,
+      2262,
+      2673,
+      2686,
+      2330,
+      2395,
+      1999,
+      2801,
+      2334,
+      2155,
+      2163,
+      2958,
+      2349,
+      1972,
+      2359,
+      2379,
+      2458,
+      2827,
+      2417,
+      1957,
+      2053,
+      3046,
+      2100,
+      1705,
+      1993,
+      2547,
+      1818,
+      1846,
+      1839,
+      2051,
+      1819,
+      1999,
+      1898,
+      2123,
+      2254,
+      2541,
+      2387,
+      2137,
+      2106,
+      2341,
+      3011,
+      2168,
+      2076,
+      2283,
+      2738,
+      1970,
+      2233,
+      2885,
+      2504,
+      2838,
+      2810,
+      2517,
+      2810,
+      2563,
+      2379,
+      2424,
+      2351,
+      3270,
+      3023,
+      2266,
+      2933,
+      1858,
+      2063,
+      2884,
+      2379,
+      2257,
+      3014,
+      1754,
+      2869,
+      1796,
+      2152,
+      2030,
+      2691,
+      2278,
+      2177,
+      2223,
+      3325,
+      1865,
+      2833,
+      1940,
+      2336,
+      2107,
+      2199,
+      2205,
+      2236,
+      2340,
+      2630,
+      2851,
+      2960,
+      2193,
+      1746,
+      2050,
+      2079,
+      1903,
+      2122,
+      1913,
+      2533,
+      2940,
+      2302,
+      2303,
+      2323,
+      1928,
+      2105,
+      2402,
+      2702,
+      2934,
+      2050,
+      2179,
+      2224
+    ],
+    "rmse": 155.94543022802503,
+    "mae": 130.64365107923408,
+    "r2": 0.8374191952867315,
+    "selected_model": {
+      "leader": "StackedEnsemble_AllModels_6_AutoML_1_20261224_70056",
+      "algorithm": "stackedensemble",
+      "parameters": {
+        "model_id": "StackedEnsemble_AllModels_6_AutoML_1_20261224_70056",
+        "training_frame": "AutoML_1_20261224_70056_training_Key_Frame__upload_899fb06fd8c92dc99316865cead74b09.hex",
+        "response_column": "FBHP",
+        "validation_frame": null,
+        "blending_frame": null,
+        "base_models": [
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_1",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_3_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_19",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_3",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_18",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_5",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_15",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_7",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_37",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_4_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_31",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_34",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_32",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_25",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_3",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_2_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_3",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_12",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_28",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_2",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_10",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_13",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_15",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_11",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_30",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_9",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_13",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_1",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_5_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_14",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_2",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_26",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_6",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_27",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_36",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_8",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_1_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_9",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_16",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_1",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_3_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_5",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_1_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_14",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_10",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_35",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_9",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_7",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_8",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_7",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_1",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_2_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_8",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XRT_1_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_5",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_4",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_6",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DRF_1_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_20",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_4",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_17",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_4",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_4",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "XGBoost_grid_1_AutoML_1_20261224_70056_model_6",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_4",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_29",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_21",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_1_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_5",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_2",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_1",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_12",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_11",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_24",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_5",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GLM_1_AutoML_1_20261224_70056",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_10",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_23",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_22",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_3",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "GBM_grid_1_AutoML_1_20261224_70056_model_33",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_3",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_2",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_2",
+            "type": "Key<Keyed>",
+            "URL": null
+          },
+          {
+            "__meta": {
+              "schema_version": 3,
+              "schema_name": "KeyV3",
+              "schema_type": "Key<Keyed>"
+            },
+            "name": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_11",
+            "type": "Key<Keyed>",
+            "URL": null
+          }
+        ],
+        "metalearner_algorithm": "glm",
+        "metalearner_nfolds": 5,
+        "metalearner_fold_assignment": null,
+        "metalearner_fold_column": null,
+        "metalearner_params": "",
+        "metalearner_transform": "NONE",
+        "max_runtime_secs": 8.546,
+        "weights_column": null,
+        "offset_column": null,
+        "custom_metric_func": null,
+        "seed": 1764,
+        "score_training_samples": 10000,
+        "keep_levelone_frame": true,
+        "export_checkpoints_dir": null,
+        "auc_type": "AUTO",
+        "gainslift_bins": -1
+      },
+      "leaderboard": [
+        {
+          "model_id": "StackedEnsemble_AllModels_6_AutoML_1_20261224_70056",
+          "rmse": 149.9364566170713,
+          "mse": 22480.941022882897,
+          "mae": 115.37467979213072,
+          "rmsle": 0.0636443811177523,
+          "mean_residual_deviance": 22480.941022882897
+        },
+        {
+          "model_id": "StackedEnsemble_BestOfFamily_6_AutoML_1_20261224_70056",
+          "rmse": 154.303763884133,
+          "mse": 23809.651548810263,
+          "mae": 116.87824961025908,
+          "rmsle": 0.0661415582750221,
+          "mean_residual_deviance": 23809.651548810263
+        },
+        {
+          "model_id": "StackedEnsemble_BestOfFamily_4_AutoML_1_20261224_70056",
+          "rmse": 157.3756558955991,
+          "mse": 24767.09706857001,
+          "mae": 118.2665287192814,
+          "rmsle": 0.0680953459019944,
+          "mean_residual_deviance": 24767.09706857001
+        },
+        {
+          "model_id": "StackedEnsemble_BestOfFamily_3_AutoML_1_20261224_70056",
+          "rmse": 158.30184704721492,
+          "mse": 25059.47477855983,
+          "mae": 122.721493269914,
+          "rmsle": 0.0658431136455916,
+          "mean_residual_deviance": 25059.47477855983
+        },
+        {
+          "model_id": "StackedEnsemble_AllModels_2_AutoML_1_20261224_70056",
+          "rmse": 158.97145586096642,
+          "mse": 25271.923778555192,
+          "mae": 123.06758336048335,
+          "rmsle": 0.0661570823120016,
+          "mean_residual_deviance": 25271.923778555192
+        },
+        {
+          "model_id": "StackedEnsemble_Best1000_1_AutoML_1_20261224_70056",
+          "rmse": 159.10424958736527,
+          "mse": 25314.162236758624,
+          "mae": 119.92331719973208,
+          "rmsle": 0.0677144384579042,
+          "mean_residual_deviance": 25314.162236758624
+        },
+        {
+          "model_id": "StackedEnsemble_AllModels_3_AutoML_1_20261224_70056",
+          "rmse": 159.14956286961106,
+          "mse": 25328.583361588288,
+          "mae": 119.7529206028346,
+          "rmsle": 0.0677645393323878,
+          "mean_residual_deviance": 25328.583361588288
+        },
+        {
+          "model_id": "StackedEnsemble_AllModels_4_AutoML_1_20261224_70056",
+          "rmse": 159.27696561088555,
+          "mse": 25369.151774211223,
+          "mae": 120.0286811045574,
+          "rmsle": 0.0677291678105635,
+          "mean_residual_deviance": 25369.151774211223
+        },
+        {
+          "model_id": "StackedEnsemble_AllModels_1_AutoML_1_20261224_70056",
+          "rmse": 159.90827864900294,
+          "mse": 25570.657580487168,
+          "mae": 124.45616061028372,
+          "rmsle": 0.0664299903096607,
+          "mean_residual_deviance": 25570.657580487168
+        },
+        {
+          "model_id": "StackedEnsemble_BestOfFamily_2_AutoML_1_20261224_70056",
+          "rmse": 160.2411625861404,
+          "mse": 25677.230186957884,
+          "mae": 124.6984158076246,
+          "rmsle": 0.0666153958251169,
+          "mean_residual_deviance": 25677.230186957884
+        },
+        {
+          "model_id": "StackedEnsemble_AllModels_5_AutoML_1_20261224_70056",
+          "rmse": 161.97746553055248,
+          "mse": 26236.69933970131,
+          "mae": 125.60029777767475,
+          "rmsle": 0.0678686537861718,
+          "mean_residual_deviance": 26236.69933970131
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_1",
+          "rmse": 163.40827001437574,
+          "mse": 26702.26270909113,
+          "mae": 122.60060800591091,
+          "rmsle": 0.0706692287972719,
+          "mean_residual_deviance": 26702.26270909113
+        },
+        {
+          "model_id": "GBM_3_AutoML_1_20261224_70056",
+          "rmse": 164.69301255647233,
+          "mse": 27123.788384926356,
+          "mae": 124.83553040214706,
+          "rmsle": 0.0684321549905086,
+          "mean_residual_deviance": 27123.788384926356
+        },
+        {
+          "model_id": "StackedEnsemble_BestOfFamily_5_AutoML_1_20261224_70056",
+          "rmse": 164.9732572356445,
+          "mse": 27216.17560293813,
+          "mae": 125.7494819324744,
+          "rmsle": 0.0699606776935087,
+          "mean_residual_deviance": 27216.17560293813
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_19",
+          "rmse": 167.24124451672253,
+          "mse": 27969.633867502176,
+          "mae": 126.98614716585072,
+          "rmsle": 0.0694867950502482,
+          "mean_residual_deviance": 27969.633867502176
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_3",
+          "rmse": 167.75700552627973,
+          "mse": 28142.412903144243,
+          "mae": 129.0106484607198,
+          "rmsle": 0.0699880702186229,
+          "mean_residual_deviance": 28142.412903144243
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_18",
+          "rmse": 167.9636568105045,
+          "mse": 28211.79000915693,
+          "mae": 128.88428668141057,
+          "rmsle": 0.0696642372912452,
+          "mean_residual_deviance": 28211.79000915693
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_81",
+          "rmse": 168.4175637761883,
+          "mse": 28364.47578830645,
+          "mae": 129.86159133098948,
+          "rmsle": 0.0701716028855169,
+          "mean_residual_deviance": 28364.47578830645
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_5",
+          "rmse": 168.45609722660635,
+          "mse": 28377.45669281985,
+          "mae": 129.60170812414796,
+          "rmsle": 0.0700596973319958,
+          "mean_residual_deviance": 28377.45669281985
+        },
+        {
+          "model_id": "StackedEnsemble_BestOfFamily_1_AutoML_1_20261224_70056",
+          "rmse": 169.02153602456576,
+          "mse": 28568.279640103578,
+          "mae": 132.93757540061907,
+          "rmsle": 0.0708055436330387,
+          "mean_residual_deviance": 28568.279640103578
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_15",
+          "rmse": 169.48392250816642,
+          "mse": 28724.799988754163,
+          "mae": 130.8309153391967,
+          "rmsle": 0.0704172803439489,
+          "mean_residual_deviance": 28724.799988754163
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_7",
+          "rmse": 170.12024502436546,
+          "mse": 28940.89776715013,
+          "mae": 130.82156617849466,
+          "rmsle": 0.0706639788018159,
+          "mean_residual_deviance": 28940.89776715013
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_37",
+          "rmse": 170.12164257856253,
+          "mse": 28941.37327362818,
+          "mae": 130.68922983216905,
+          "rmsle": 0.0707430312786924,
+          "mean_residual_deviance": 28941.37327362818
+        },
+        {
+          "model_id": "GBM_4_AutoML_1_20261224_70056",
+          "rmse": 170.2784852471668,
+          "mse": 28994.7625380696,
+          "mae": 132.68255098941094,
+          "rmsle": 0.0707332733850955,
+          "mean_residual_deviance": 28994.7625380696
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_31",
+          "rmse": 170.34002331511624,
+          "mse": 29015.723542994343,
+          "mae": 131.33160001461988,
+          "rmsle": 0.070642964972096,
+          "mean_residual_deviance": 29015.723542994343
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_34",
+          "rmse": 170.46561918731123,
+          "mse": 29058.52732491341,
+          "mae": 132.79395529625234,
+          "rmsle": 0.0716842031475323,
+          "mean_residual_deviance": 29058.52732491341
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_32",
+          "rmse": 170.91807030961843,
+          "mse": 29212.98675836367,
+          "mae": 134.6944924089306,
+          "rmsle": 0.0708365403287436,
+          "mean_residual_deviance": 29212.98675836367
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_79",
+          "rmse": 170.98527711479974,
+          "mse": 29235.964990024862,
+          "mae": 131.34802466967795,
+          "rmsle": 0.0710634740852289,
+          "mean_residual_deviance": 29235.964990024862
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_25",
+          "rmse": 171.05814003376557,
+          "mse": 29260.887271811356,
+          "mae": 131.53719209752418,
+          "rmsle": 0.0715844823651101,
+          "mean_residual_deviance": 29260.887271811356
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_3",
+          "rmse": 171.32576594591615,
+          "mse": 29352.51807695485,
+          "mae": 133.42255513956874,
+          "rmsle": 0.0736140389170753,
+          "mean_residual_deviance": 29352.51807695485
+        },
+        {
+          "model_id": "GBM_2_AutoML_1_20261224_70056",
+          "rmse": 171.48036344890826,
+          "mse": 29405.51504856967,
+          "mae": 132.37335547549478,
+          "rmsle": 0.0715983780862692,
+          "mean_residual_deviance": 29405.51504856967
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_3",
+          "rmse": 171.6077461195312,
+          "mse": 29449.21852822547,
+          "mae": 132.87006229682257,
+          "rmsle": 0.0713224154612728,
+          "mean_residual_deviance": 29449.21852822547
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_12",
+          "rmse": 172.24070995762085,
+          "mse": 29666.862166705272,
+          "mae": 133.14845736714818,
+          "rmsle": 0.0709625754080549,
+          "mean_residual_deviance": 29666.862166705272
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_31",
+          "rmse": 172.62809147790944,
+          "mse": 29800.45796730547,
+          "mae": 132.0795716151295,
+          "rmsle": 0.0713774489609053,
+          "mean_residual_deviance": 29800.45796730547
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_28",
+          "rmse": 172.99813281225244,
+          "mse": 29928.35395652573,
+          "mae": 135.06127397278283,
+          "rmsle": 0.072257458735343,
+          "mean_residual_deviance": 29928.35395652573
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_84",
+          "rmse": 173.0101930683466,
+          "mse": 29932.52690554657,
+          "mae": 133.49616505757174,
+          "rmsle": 0.0718893626055597,
+          "mean_residual_deviance": 29932.52690554657
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_76",
+          "rmse": 173.05461989410446,
+          "mse": 29947.90146669298,
+          "mae": 134.91507539112126,
+          "rmsle": 0.0723291006682163,
+          "mean_residual_deviance": 29947.90146669298
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_2",
+          "rmse": 173.28158076903594,
+          "mse": 30026.50623381593,
+          "mae": 134.7998939872588,
+          "rmsle": 0.0727304795795574,
+          "mean_residual_deviance": 30026.50623381593
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_10",
+          "rmse": 173.71874341030377,
+          "mse": 30178.20181205496,
+          "mae": 134.89833898352296,
+          "rmsle": 0.0722315320153538,
+          "mean_residual_deviance": 30178.20181205496
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_83",
+          "rmse": 173.7884119201956,
+          "mse": 30202.412117743588,
+          "mae": 131.76729230139793,
+          "rmsle": 0.0722074887232093,
+          "mean_residual_deviance": 30202.412117743588
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_13",
+          "rmse": 173.79761953609477,
+          "mse": 30205.61255641315,
+          "mae": 133.01457603401207,
+          "rmsle": 0.072059469649019,
+          "mean_residual_deviance": 30205.61255641315
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_15",
+          "rmse": 173.82940464284098,
+          "mse": 30216.66191848455,
+          "mae": 134.47625179418782,
+          "rmsle": 0.0727150772429143,
+          "mean_residual_deviance": 30216.66191848455
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_11",
+          "rmse": 173.9467894624142,
+          "mse": 30257.48556428145,
+          "mae": 136.61220985771027,
+          "rmsle": 0.0715188057512825,
+          "mean_residual_deviance": 30257.48556428145
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_30",
+          "rmse": 174.28399886808594,
+          "mse": 30374.912261450987,
+          "mae": 136.12294571907643,
+          "rmsle": 0.0725831583897728,
+          "mean_residual_deviance": 30374.912261450987
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_9",
+          "rmse": 174.79441662657794,
+          "mse": 30553.088083825707,
+          "mae": 134.4242561903576,
+          "rmsle": 0.0721958889166124,
+          "mean_residual_deviance": 30553.088083825707
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_13",
+          "rmse": 175.3858470224126,
+          "mse": 30760.195335769116,
+          "mae": 136.52995064754614,
+          "rmsle": 0.072431928014055,
+          "mean_residual_deviance": 30760.195335769116
+        },
+        {
+          "model_id": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_1",
+          "rmse": 175.42612208056028,
+          "mse": 30774.32430822364,
+          "mae": 130.9441844630943,
+          "rmsle": 0.0756188190957125,
+          "mean_residual_deviance": 30774.32430822364
+        },
+        {
+          "model_id": "GBM_5_AutoML_1_20261224_70056",
+          "rmse": 175.70106353444618,
+          "mse": 30870.863727135496,
+          "mae": 134.8368543568942,
+          "rmsle": 0.0729172977438747,
+          "mean_residual_deviance": 30870.863727135496
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_14",
+          "rmse": 175.79033960996895,
+          "mse": 30902.24350018822,
+          "mae": 137.86373860403995,
+          "rmsle": 0.0730750789030763,
+          "mean_residual_deviance": 30902.24350018822
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_2",
+          "rmse": 175.8999552119139,
+          "mse": 30940.794243553315,
+          "mae": 135.636107678998,
+          "rmsle": 0.0755639086296555,
+          "mean_residual_deviance": 30940.794243553315
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_26",
+          "rmse": 175.98674751726486,
+          "mse": 30971.33530170553,
+          "mae": 131.67815719073093,
+          "rmsle": 0.0731338027868565,
+          "mean_residual_deviance": 30971.33530170553
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_6",
+          "rmse": 176.6656022630498,
+          "mse": 31210.735022966102,
+          "mae": 136.0106020169668,
+          "rmsle": 0.0768206716943142,
+          "mean_residual_deviance": 31210.735022966102
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_27",
+          "rmse": 176.76833860874308,
+          "mse": 31247.04553449525,
+          "mae": 135.1492524522162,
+          "rmsle": 0.0734032977002291,
+          "mean_residual_deviance": 31247.04553449525
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_36",
+          "rmse": 176.9654016076218,
+          "mse": 31316.753366146877,
+          "mae": 133.48933954023838,
+          "rmsle": 0.0736998677682939,
+          "mean_residual_deviance": 31316.753366146877
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_8",
+          "rmse": 177.01175299402115,
+          "mse": 31333.16069801636,
+          "mae": 140.3729710243531,
+          "rmsle": 0.0725071761479518,
+          "mean_residual_deviance": 31333.16069801636
+        },
+        {
+          "model_id": "XGBoost_1_AutoML_1_20261224_70056",
+          "rmse": 177.065640091373,
+          "mse": 31352.240900967645,
+          "mae": 138.4159513127884,
+          "rmsle": 0.0736342403569794,
+          "mean_residual_deviance": 31352.240900967645
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_9",
+          "rmse": 177.07030713290212,
+          "mse": 31353.893668140285,
+          "mae": 138.15415294910238,
+          "rmsle": 0.0772970957097246,
+          "mean_residual_deviance": 31353.893668140285
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_33",
+          "rmse": 177.208520910373,
+          "mse": 31402.859883242105,
+          "mae": 141.4983020756869,
+          "rmsle": 0.0728083648320508,
+          "mean_residual_deviance": 31402.859883242105
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_16",
+          "rmse": 177.2565094446752,
+          "mse": 31419.87014051023,
+          "mae": 136.23529447182207,
+          "rmsle": 0.0735033607587472,
+          "mean_residual_deviance": 31419.87014051023
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_1",
+          "rmse": 177.42028594842418,
+          "mse": 31477.9578660206,
+          "mae": 137.15162525561033,
+          "rmsle": 0.0730724805706402,
+          "mean_residual_deviance": 31477.9578660206
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_77",
+          "rmse": 177.9866689247497,
+          "mse": 31679.25431492846,
+          "mae": 134.80030208169072,
+          "rmsle": 0.0735583602129006,
+          "mean_residual_deviance": 31679.25431492846
+        },
+        {
+          "model_id": "XGBoost_3_AutoML_1_20261224_70056",
+          "rmse": 178.70450925636635,
+          "mse": 31935.30162855873,
+          "mae": 136.20824376048657,
+          "rmsle": 0.0733670392351085,
+          "mean_residual_deviance": 31935.30162855873
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_5",
+          "rmse": 178.94251689845737,
+          "mse": 32020.424353954702,
+          "mae": 133.9392328328138,
+          "rmsle": 0.0770979205759671,
+          "mean_residual_deviance": 32020.424353954702
+        },
+        {
+          "model_id": "DeepLearning_1_AutoML_1_20261224_70056",
+          "rmse": 178.99014900494112,
+          "mse": 32037.47344081102,
+          "mae": 141.4812117443072,
+          "rmsle": 0.0752487961875866,
+          "mean_residual_deviance": 32037.47344081102
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_14",
+          "rmse": 179.0077637998752,
+          "mse": 32043.77950063191,
+          "mae": 138.6204744975462,
+          "rmsle": 0.0739124834746079,
+          "mean_residual_deviance": 32043.77950063191
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_10",
+          "rmse": 179.42046947736296,
+          "mse": 32191.704867477336,
+          "mae": 139.91411822102293,
+          "rmsle": 0.0755411179983485,
+          "mean_residual_deviance": 32191.704867477336
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_35",
+          "rmse": 179.65175129464276,
+          "mse": 32274.751743232177,
+          "mae": 139.25821107719938,
+          "rmsle": 0.0749249885489165,
+          "mean_residual_deviance": 32274.751743232177
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_9",
+          "rmse": 179.94803071918847,
+          "mse": 32381.293759714,
+          "mae": 134.87759475389083,
+          "rmsle": 0.0741403334881547,
+          "mean_residual_deviance": 32381.293759714
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_85",
+          "rmse": 180.3992935933191,
+          "mse": 32543.90512896854,
+          "mae": 136.7395767260495,
+          "rmsle": 0.0749220265183301,
+          "mean_residual_deviance": 32543.90512896854
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_75",
+          "rmse": 180.77631114277835,
+          "mse": 32680.074670390608,
+          "mae": 138.08849384757036,
+          "rmsle": 0.0753586170787573,
+          "mean_residual_deviance": 32680.074670390608
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_7",
+          "rmse": 181.1990150382451,
+          "mse": 32833.08305083017,
+          "mae": 141.0987755173014,
+          "rmsle": 0.0785899982570866,
+          "mean_residual_deviance": 32833.08305083017
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_8",
+          "rmse": 182.9362191884679,
+          "mse": 33465.66029097117,
+          "mae": 141.4660907743731,
+          "rmsle": 0.0768979258725067,
+          "mean_residual_deviance": 33465.66029097117
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_7",
+          "rmse": 183.67608891072123,
+          "mse": 33736.905637539174,
+          "mae": 138.58192367333405,
+          "rmsle": 0.0763086966378297,
+          "mean_residual_deviance": 33736.905637539174
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_82",
+          "rmse": 184.0624104326261,
+          "mse": 33878.97093426851,
+          "mae": 139.5583456165425,
+          "rmsle": 0.0760505026613933,
+          "mean_residual_deviance": 33878.97093426851
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_80",
+          "rmse": 184.53811710931032,
+          "mse": 34054.31666624953,
+          "mae": 139.73491923829044,
+          "rmsle": 0.0769329678588293,
+          "mean_residual_deviance": 34054.31666624953
+        },
+        {
+          "model_id": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_1",
+          "rmse": 185.9711646572332,
+          "mse": 34585.27408396774,
+          "mae": 141.28056310506307,
+          "rmsle": 0.0790394917669609,
+          "mean_residual_deviance": 34585.27408396774
+        },
+        {
+          "model_id": "XGBoost_2_AutoML_1_20261224_70056",
+          "rmse": 186.62893154981893,
+          "mse": 34830.358091427,
+          "mae": 142.0617800718986,
+          "rmsle": 0.0773072414496901,
+          "mean_residual_deviance": 34830.358091427
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_8",
+          "rmse": 187.93422551335064,
+          "mse": 35319.27311930293,
+          "mae": 145.49435424804688,
+          "rmsle": 0.0777495280196069,
+          "mean_residual_deviance": 35319.27311930293
+        },
+        {
+          "model_id": "XRT_1_AutoML_1_20261224_70056",
+          "rmse": 189.81499322005456,
+          "mse": 36029.73165112936,
+          "mae": 144.62625755497805,
+          "rmsle": 0.078766650658244,
+          "mean_residual_deviance": 36029.73165112936
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_5",
+          "rmse": 189.87670118988584,
+          "mse": 36053.1616547532,
+          "mae": 145.81458149347904,
+          "rmsle": 0.0779971526282981,
+          "mean_residual_deviance": 36053.1616547532
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_4",
+          "rmse": 190.00779366567025,
+          "mse": 36102.96165369591,
+          "mae": 149.10840499161074,
+          "rmsle": 0.0795976740912739,
+          "mean_residual_deviance": 36102.96165369591
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_78",
+          "rmse": 190.65156634912705,
+          "mse": 36348.01975137559,
+          "mae": 143.9484089137695,
+          "rmsle": 0.0789859120218001,
+          "mean_residual_deviance": 36348.01975137559
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_6",
+          "rmse": 191.317179901231,
+          "mse": 36602.26332535999,
+          "mae": 144.62091083226878,
+          "rmsle": 0.0789983172913904,
+          "mean_residual_deviance": 36602.26332535999
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_32",
+          "rmse": 191.6058457764707,
+          "mse": 36712.80013571667,
+          "mae": 148.09003730108273,
+          "rmsle": 0.0791581056334966,
+          "mean_residual_deviance": 36712.80013571667
+        },
+        {
+          "model_id": "DRF_1_AutoML_1_20261224_70056",
+          "rmse": 191.85082804365013,
+          "mse": 36806.74022103423,
+          "mae": 144.11788289934202,
+          "rmsle": 0.0787863575230295,
+          "mean_residual_deviance": 36806.74022103423
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_20",
+          "rmse": 192.00863147601504,
+          "mse": 36867.31456129215,
+          "mae": 146.51100931181065,
+          "rmsle": 0.0799559731096775,
+          "mean_residual_deviance": 36867.31456129215
+        },
+        {
+          "model_id": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_4",
+          "rmse": 192.1405683215083,
+          "mse": 36917.99799491221,
+          "mae": 150.88023484578034,
+          "rmsle": 0.0827348069405763,
+          "mean_residual_deviance": 36917.99799491221
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_17",
+          "rmse": 192.94308044270915,
+          "mse": 37227.03229072173,
+          "mae": 147.67546065720165,
+          "rmsle": 0.0803639076078746,
+          "mean_residual_deviance": 37227.03229072173
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_4",
+          "rmse": 194.1928789554348,
+          "mse": 37710.87423700016,
+          "mae": 146.15891519098625,
+          "rmsle": 0.0825664466921067,
+          "mean_residual_deviance": 37710.87423700016
+        },
+        {
+          "model_id": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_4",
+          "rmse": 199.5502926911179,
+          "mse": 39820.31931311082,
+          "mae": 155.77502971355398,
+          "rmsle": 0.0822082456222175,
+          "mean_residual_deviance": 39820.31931311082
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_6",
+          "rmse": 199.8908338407238,
+          "mse": 39956.34545353985,
+          "mae": 155.43855930814806,
+          "rmsle": 0.0830562637020905,
+          "mean_residual_deviance": 39956.34545353985
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_4",
+          "rmse": 204.87036453028,
+          "mse": 41971.86626276981,
+          "mae": 154.09239112781322,
+          "rmsle": 0.084685522098751,
+          "mean_residual_deviance": 41971.86626276981
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_29",
+          "rmse": 207.9623828306519,
+          "mse": 43248.35267260262,
+          "mae": 159.60837780618644,
+          "rmsle": 0.0861924292794933,
+          "mean_residual_deviance": 43248.35267260262
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_21",
+          "rmse": 208.38965652964825,
+          "mse": 43426.24894854477,
+          "mae": 158.85869520872606,
+          "rmsle": 0.0866512310472737,
+          "mean_residual_deviance": 43426.24894854477
+        },
+        {
+          "model_id": "GBM_1_AutoML_1_20261224_70056",
+          "rmse": 210.04163617912525,
+          "mse": 44117.48892880402,
+          "mae": 160.65407296189483,
+          "rmsle": 0.0872615935233853,
+          "mean_residual_deviance": 44117.48892880402
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_34",
+          "rmse": 210.2084026730915,
+          "mse": 44187.5725543726,
+          "mae": 160.199265448039,
+          "rmsle": 0.085729601052196,
+          "mean_residual_deviance": 44187.5725543726
+        },
+        {
+          "model_id": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_5",
+          "rmse": 212.6651555814059,
+          "mse": 45226.4683984636,
+          "mae": 170.7600664088799,
+          "rmsle": 0.0878026904300775,
+          "mean_residual_deviance": 45226.4683984636
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_2",
+          "rmse": 213.53180318363212,
+          "mse": 45595.83097085341,
+          "mae": 160.28383103946243,
+          "rmsle": 0.0881607850972342,
+          "mean_residual_deviance": 45595.83097085341
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_1",
+          "rmse": 213.56325665059305,
+          "mse": 45609.26459120707,
+          "mae": 160.98161061244826,
+          "rmsle": 0.0888519701158975,
+          "mean_residual_deviance": 45609.26459120707
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_12",
+          "rmse": 215.2026535135007,
+          "mse": 46312.18207925184,
+          "mae": 165.42774558346568,
+          "rmsle": 0.0895703641405921,
+          "mean_residual_deviance": 46312.18207925184
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_11",
+          "rmse": 215.48161625552427,
+          "mse": 46432.32694409302,
+          "mae": 164.55689956899508,
+          "rmsle": 0.0894931869661729,
+          "mean_residual_deviance": 46432.32694409302
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_24",
+          "rmse": 215.8844123140587,
+          "mse": 46606.0794801865,
+          "mae": 164.73387150863803,
+          "rmsle": 0.0901586279277079,
+          "mean_residual_deviance": 46606.0794801865
+        },
+        {
+          "model_id": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_5",
+          "rmse": 216.77058963155943,
+          "mse": 46989.48852921394,
+          "mae": 164.18480364708626,
+          "rmsle": 0.0927231567743979,
+          "mean_residual_deviance": 46989.48852921394
+        },
+        {
+          "model_id": "GLM_1_AutoML_1_20261224_70056",
+          "rmse": 218.730101426754,
+          "mse": 47842.85727015809,
+          "mae": 173.5890907663101,
+          "rmsle": 0.0927078606894004,
+          "mean_residual_deviance": 47842.85727015809
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_10",
+          "rmse": 220.5473364906462,
+          "mse": 48641.12763311832,
+          "mae": 173.564055682032,
+          "rmsle": 0.0950603382716008,
+          "mean_residual_deviance": 48641.12763311832
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_23",
+          "rmse": 223.10559313280496,
+          "mse": 49776.10568714071,
+          "mae": 171.38553077866916,
+          "rmsle": 0.0923477207267659,
+          "mean_residual_deviance": 49776.10568714071
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_22",
+          "rmse": 230.8944664424205,
+          "mse": 53312.254633730045,
+          "mae": 176.572973793852,
+          "rmsle": 0.0948329091338251,
+          "mean_residual_deviance": 53312.254633730045
+        },
+        {
+          "model_id": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_3",
+          "rmse": 238.98596384071527,
+          "mse": 57114.29091287567,
+          "mae": 189.6246111057866,
+          "rmsle": 0.0971578809942137,
+          "mean_residual_deviance": 57114.29091287567
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_33",
+          "rmse": 245.65875205218035,
+          "mse": 60348.22245983462,
+          "mae": 185.0921413385273,
+          "rmsle": 0.100387263174006,
+          "mean_residual_deviance": 60348.22245983462
+        },
+        {
+          "model_id": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_3",
+          "rmse": 253.0768854917956,
+          "mse": 64047.9099702274,
+          "mae": 197.46417584891097,
+          "rmsle": 0.1035241051167796,
+          "mean_residual_deviance": 64047.9099702274
+        },
+        {
+          "model_id": "DeepLearning_grid_3_AutoML_1_20261224_70056_model_2",
+          "rmse": 292.5621592295972,
+          "mse": 85592.61701308416,
+          "mae": 234.52831407369152,
+          "rmsle": 0.1190896835072716,
+          "mean_residual_deviance": 85592.61701308416
+        },
+        {
+          "model_id": "GBM_grid_1_AutoML_1_20261224_70056_model_86",
+          "rmse": 297.3320621775003,
+          "mse": 88406.35519872491,
+          "mae": 236.83996369324416,
+          "rmsle": 0.1218403022438485,
+          "mean_residual_deviance": 88406.35519872491
+        },
+        {
+          "model_id": "DeepLearning_grid_2_AutoML_1_20261224_70056_model_2",
+          "rmse": 299.0920062544045,
+          "mse": 89456.02820528476,
+          "mae": 230.6760142539186,
+          "rmsle": 0.118977920686722,
+          "mean_residual_deviance": 89456.02820528476
+        },
+        {
+          "model_id": "DeepLearning_grid_1_AutoML_1_20261224_70056_model_11",
+          "rmse": 310.45847119439674,
+          "mse": 96384.46233636208,
+          "mae": 236.35044110650145,
+          "rmsle": 0.1275785375580086,
+          "mean_residual_deviance": 96384.46233636208
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_35",
+          "rmse": 1479.6959363300252,
+          "mse": 2189500.0639915904,
+          "mae": 1422.1171488921914,
+          "rmsle": 0.9318625791906788,
+          "mean_residual_deviance": 2189500.0639915904
+        },
+        {
+          "model_id": "XGBoost_grid_1_AutoML_1_20261224_70056_model_36",
+          "rmse": 1776.534527219539,
+          "mse": 3156074.926403151,
+          "mae": 1740.8435353528732,
+          "rmsle": 1.212652553750076,
+          "mean_residual_deviance": 3156074.926403151
+        }
+      ]
+    },
+    "feature_importances": [
+      116482.90881635135,
+      47215.310506978094,
+      4697.426694697283,
+      14844.914384291123,
+      44712.6278312919,
+      6682.323661613334,
+      3913.793220585723,
+      3806.0873114629676
+    ],
+    "madm": 370.2335194889096,
+    "prediction_dispersion": 13.210248923346011,
+    "prediction_median": 2802.623339175758,
+    "pei95": [
+      -249.92956467950344,
+      337.98589629656817
+    ],
+    "unc_m": 44.02816580853236,
+    "residual_sd": 149.97843392246725,
+    "residual_in_sample_coverage": 0.949748743718593,
+    "mad": 370.2335194889096,
+    "uncertainty": 13.210248923346011
+  }
+]
