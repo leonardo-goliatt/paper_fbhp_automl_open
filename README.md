@@ -6,6 +6,9 @@ Journal of CO2 Utilization (manuscript JCOU-D-26-01342).
 
 ## Contents
 
+- `selected_models.csv`: original run-by-run record with full
+  framework-specific configuration details, as exported from the
+  experiments.
 - `selected_models_standardized.csv`: final model or configuration
   selected in each of the 180 optimization runs, 30 runs for each of six
   AutoML frameworks (AutoGluon, Auto-Sklearn, FLAML, TPOT, H2O, Fedot).
