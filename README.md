@@ -71,7 +71,7 @@ The original environment used Linux/Ubuntu, Python 3.8.10 for training and Pytho
 | h2o | 3.46.0.6 |
 | FLAML | 2.3.3 |
 
-Effective imports observed in the original training environment: NumPy 1.24.4, pandas 1.5.3, SciPy 1.8.0, scikit-learn 1.2.2, joblib 1.2.0, XGBoost 1.7.2 and IPython 8.12.3. The loader also requires openpyxl, seaborn and matplotlib; the worker requires psutil. The original inventory contains duplicate distributions and is **not a validated lockfile**. In particular, auto-sklearn 0.15.0 declares a scikit-learn range incompatible with the observed 1.2.2 installation. The repository provides `requirements.txt`; verify its contents and compatibility with each interpreter before installation. Do not assume that this single file recreates both environments or suppress dependency checks to claim reproducibility.
+Effective imports observed in the original training environment: NumPy 1.24.4, pandas 1.5.3, SciPy 1.8.0, scikit-learn 1.2.2, joblib 1.2.0, XGBoost 1.7.2 and IPython 8.12.3. The loader also requires openpyxl, seaborn and matplotlib; the worker requires psutil.  In particular, auto-sklearn 0.15.0 declares a scikit-learn range incompatible with the observed 1.2.2 installation. The repository provides `requirements.txt`; verify its contents and compatibility with each interpreter before installation. Do not assume that this single file recreates both environments or suppress dependency checks to claim reproducibility.
 
 ### Environment preparation
 
